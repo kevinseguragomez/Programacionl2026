@@ -1,0 +1,72 @@
+
+						Universidad Mariano Gálvez de Guatemala
+					  Facultad de Ingeniería en Sistemas de Información 
+						    y Ciencias de la Computación
+
+
+
+		> Programación I
+                > Marco Tulio Valdez Albizurez
+
+
+
+
+
+									                > Kevin Darwin Segura Gómez
+										                    Tercer Semestre
+											                 Sección “B”
+
+				                 	Resumen de Git y Github
+
+
+
+
+			        Centro Universitario Jalapa Plan Sábado, 27 de febrero de 2026
+
+
+
+1. ¿Qué es GIT? Git es un sistema de control de versiones que permite registrar y administrar los cambios realizados en archivos o proyectos.
+Sirve para:
+* Guardar el historial de cambios.
+* Trabajar en equipo.
+* Recuperar versiones anteriores.
+* Organizar el desarrollo de un proyecto.
+
+2. ¿Cuáles son los comandos más importantes y para qué sirven?
+Algunos comandos principales son:
+* git init ? Inicializa un repositorio nuevo.
+* git status ? Muestra el estado de los archivos.
+* git add . ? Agrega archivos al área de preparación (staging).
+* git commit -m "mensaje" ? Guarda los cambios con un mensaje descriptivo.
+* git log ? Muestra el historial de commits.
+* git branch ? Muestra o crea ramas.
+* git checkout ? Cambia de rama.
+* git merge ? Une ramas.
+* git clone ? Copia un repositorio remoto.
+* git push ? Sube cambios al repositorio remoto.
+* git pull ? Descarga cambios del repositorio remoto.
+3. ¿Cuál es la diferencia entre Git y GitHub?
+* Git es una herramienta que se instala en la computadora para controlar versiones.
+* GitHub es una plataforma en internet donde se almacenan los repositorios y se comparten proyectos.
+En pocas palabras: Git trabaja localmente, GitHub trabaja en la nube.
+
+4. Enumere los comandos para subir cambios a un repositorio
+Los pasos básicos son:
+1. git add .
+2. git commit -m "mensaje del cambio"
+3. git push origin main
+Si es la primera vez que se conecta el repositorio:
+1. git remote add origin URL_DEL_REPOSITORIO
+2. git branch -M main
+3. git push -u origin main
+
+5. ¿Qué es una branch?
+Una branch (rama) es una copia del proyecto que permite trabajar en nuevas funciones o cambios sin afectar la versión principal.
+Sirve para:
+* Probar nuevas ideas.
+* Trabajar en equipo.
+* Evitar dañar la rama principal (main).
+
+
+
+
